@@ -1,0 +1,40 @@
+{
+  "users": [
+    {
+      "_id": "r6o9i1eye",
+      "username": "James Bond",
+      "email": "bond@gmail.com",
+      "password": "$2b$10$xOpGH2evwitU2bDldbHHDuRtQBsxQYNcYtHb3Q32Z9nY7w5Io87IO",
+      "role": "commuter",
+      "createdAt": "2026-08-16T20:34:45.734Z"
+    },
+    {
+      "_id": "7xtzkiwc5",
+      "username": "King Soul",
+      "email": "soul@gmail.com",
+      "password": "$2b$10$.VPm5lMhNcqzo6YSTAtQbOZZuAhYksC7z./60lM6SJGrrHb.tGv3i",
+      "role": "commuter",
+      "createdAt": "2026-08-16T21:18:48.806Z"
+    }
+  ],
+  "bookings": [
+    {
+      "origin": "Current Location",
+      "destination": "Bree Taxi Rank",
+      "seats": 9,
+      "totalCost": 48,
+      "reference": "SLT-8743",
+      "ticketCode": "TCK-11178",
+      "date": "21 Aug 2026"
+    },
+    {
+      "origin": "Current Location",
+      "destination": "Bree Taxi Rank (JHB CBD)",
+      "seats": 2,
+      "totalCost": 34,
+      "reference": "SLT-7587",
+      "ticketCode": "TCK-39533",
+      "date": "27 Aug 2026"
+    }
+  ]
+}
